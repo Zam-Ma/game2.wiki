@@ -10,9 +10,9 @@ I would like to create a fun, but not addictive game for my children that teache
 I also started my computer science degree and I want to have projects done in parallel to the course to include in my portfolio. 
 
 # What is the core game loop?
-Character walks to the right (side scrolling game) and bumps into an obstacle.
-Player clicks/taps and the character overcomes the obstacle.
-Repeat with different challenges/obstacles and different mechanics.
+- Character walks to the right (side scrolling game) and bumps into an obstacle.
+- Player clicks/taps and the character overcomes the obstacle.
+- Repeat with different challenges/obstacles and different mechanics.
 
 # Game mechanics progression
 It is a side scroller game with obstacles/challenges to surpass. A child start walking to the right side of the screen and the camera follows. The child bumps into an obstacle and in order to overcome it, all the User has to do is to tap/click anywhere on the screen. 
