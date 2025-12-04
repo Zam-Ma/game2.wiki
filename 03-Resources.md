@@ -1,2 +1,2 @@
-Pixel Composer - [Pixel Composer](https://pixel-composer.com/)
-Aseprite - [Aseprite](https://www.aseprite.org/)
+* Pixel Composer - [Pixel Composer](https://pixel-composer.com/)
+* Aseprite - [Aseprite](https://www.aseprite.org/)
